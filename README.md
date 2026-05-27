@@ -26,17 +26,13 @@ The application is split into two main components:
 
 ---
 
-## 📊 UML Overview
+## 📱 Overview
 
-- `MainActivity`
-  - Handles UI and lifecycle
-  - Controls video playback
-  - Starts/stops control loop
+This project is an Android application that combines:
 
-- `MavlinkController`
-  - Handles UDP communication
-  - Generates MAVLink-like packets
-
+- 📡 **Ultra-low latency RTSP video streaming** (via VLC)
+- 🎮 **Real-time MAVLink-like control over UDP**
+- 🔐 Designed for **VPN environments (e.g. WireGuard)**
 ---
 
 ## ⚙️ Requirements
